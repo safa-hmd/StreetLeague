@@ -1,0 +1,12 @@
+.logo-abbr {
+    width: 250px !important;
+    height: auto !important;
+    max-width: none !important;
+}
+/* Masquer les cercles décoratifs au-dessus du menu */
+.circle.green,
+.circle.blue,
+svg.circle-green,
+svg.circle-blue {
+    display: none !important;
+}

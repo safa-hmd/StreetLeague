@@ -1,0 +1,22 @@
+:host {
+    display: block;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.footer-container {
+    width: 100%;
+    padding: 20px 0;
+}
+
+.footer-content {
+    max-width: 75%; /* 9/12 */
+    margin: 0 auto;
+    text-align: center;
+}
+
+.copyright p {
+    margin: 0;
+    font-size: 14px;
+    color: #ffffff;
+}

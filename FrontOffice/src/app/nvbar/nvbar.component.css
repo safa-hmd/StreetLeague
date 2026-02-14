@@ -1,0 +1,27 @@
+/* Fixer le header en haut et lui donner un fond noir */
+.main-header {
+    position: fixed;      /* Fixe le header */
+    top: 0;               /* En haut de la page */
+    left: 0;
+    width: 100%;          /* Prend toute la largeur */
+    z-index: 9999;        /* Toujours au-dessus du contenu */
+    background-color: #000; /* Fond noir */
+    transition: all 0.3s ease; /* Pour un effet smooth si besoin */
+}
+
+/* Pour éviter que le contenu soit caché sous le header */
+body {
+    padding-top: 100px; /* Ajuste cette valeur selon la hauteur de ton header */
+}
+
+/* Optionnel : changer la couleur des liens dans le menu pour qu'ils soient visibles sur fond noir */
+.main-header .navigation li a {
+    color: #fff;
+}
+
+/* Optionnel : bouton et icônes header */
+.main-header_button a,
+.search-box-btn span,
+.mobile-nav-toggler span {
+    color: #fff;
+}
